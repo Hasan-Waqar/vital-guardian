@@ -1,5 +1,14 @@
-# Vital Guardian: Multimodal ICU Patient Monitoring
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3ACB2D3E%2C100%3AEF473A&amp;height=200&amp;section=header&amp;fontColor=ffffff&amp;animation=fadeIn&amp;text=Vital%20Guardian&amp;fontSize=42&amp;fontAlignY=36&amp;desc=Multimodal%20ICU%20patient%20monitoring%20%C2%B7%20vision%20%2B%20audio%20%2B%20LLM&amp;descSize=17&amp;descAlignY=58" alt="Vital Guardian"/>
+
+<img src="https://img.shields.io/badge/Accuracy-97.2%25-2ea44f?style=for-the-badge" alt="Accuracy: 97.2%"/> <img src="https://img.shields.io/badge/False%20alarms-1.8%25-1f6feb?style=for-the-badge" alt="False alarms: 1.8%"/> <img src="https://img.shields.io/badge/Alert%20latency-1.31%20s-8957e5?style=for-the-badge" alt="Alert latency: 1.31 s"/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/OpenVINO-0071C5?style=flat-square&amp;logo=intel&amp;logoColor=white" alt="OpenVINO"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe"/> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="Whisper"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/>
+
+</div>
+
+---
 **Final year project at FAST-NUCES Islamabad**, built as a three-person team with Mahad Khan.
 
 > **My role:** I owned the **Auditory Watchdog**, the system's audio module, from design through deployment. I also contributed to the vision pipeline and the Gemini verification layer, and moved model inference off the remote Kaggle endpoint onto a local GPU, so the vision and audio models run fully offline on the machine itself.
@@ -9,7 +18,7 @@ detects **falls, seizures and audible distress**, verifies each candidate alert 
 an LLM, and sends a short clinical report to the nurses' dashboard. All raw video and
 audio is processed on the device. Only structured event data (JSON) ever leaves it.
 
-## Results
+## 📊 Results
 
 Evaluated on public and simulated data, not a clinical trial.
 
@@ -37,7 +46,7 @@ under the 2-second requirement.
 Recall is deliberately prioritised over precision: in an ICU, a missed fall is worse
 than a false alarm, and the LLM layer filters the false alarms out afterwards.
 
-## How it works
+## ⚙️ How it works
 
 ```
  Camera ─► Visual Guardian ─┐
@@ -71,7 +80,7 @@ than a false alarm, and the LLM layer filters the false alarms out afterwards.
 **Dashboard** (`scripts/demo/`): FastAPI and WebSocket backend, PostgreSQL storage,
 and nurse and admin views with alert history.
 
-## Run it
+## 🚀 Run it
 
 ```bash
 cp .env.example .env          # add your own GEMINI_API_KEY
@@ -87,7 +96,7 @@ Kaggle GPU inference mode.
 The demo database seeds **fictional** staff accounts with simple passwords. Change
 them before running anywhere other than your own machine.
 
-## Repository layout
+## 📁 Repository layout
 
 | Path | What's inside |
 |---|---|
@@ -98,3 +107,11 @@ them before running anywhere other than your own machine.
 | `notebooks/` | Kaggle training notebooks (fall, seizure, k-fold) |
 | `report/` | LaTeX chapters of the project report |
 | `docs/` | Architecture notes, training guides, analysis |
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3ACB2D3E%2C100%3AEF473A&amp;height=110&amp;section=footer&amp;fontColor=ffffff&amp;animation=fadeIn" alt="footer"/>
+
+</div>
